@@ -1,0 +1,5 @@
+state,tracked_records,lifecycle_stage__ARCHIVED,lifecycle_stage__DETECTED,lifecycle_stage__PERMITTED,lifecycle_stage__PLANNED,lifecycle_stage__PRE_OPENING,lifecycle_stage__UNDER_CONSTRUCTION,cost_range__$100K–$250K,cost_range__$1M+,cost_range__$250K–$500K,cost_range__$500K–$1M,cost_range__UNKNOWN,cost_range__Under $100K,"area_range__1,500–2,500 sq ft","area_range__2,500–5,000 sq ft","area_range__5,000+ sq ft",area_range__UNKNOWN,"area_range__Under 1,500 sq ft"
+CA,11,0,0,3,0,8,0,5,0,1,2,0,3,0,0,1,10,0
+IL,12,3,3,6,0,0,0,5,0,5,1,0,1,0,0,0,12,0
+PA,12,2,1,7,0,2,0,0,0,0,0,12,0,0,0,0,12,0
+TX,97,2,77,0,7,0,11,23,9,39,21,0,5,18,56,20,2,1
